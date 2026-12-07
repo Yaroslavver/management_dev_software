@@ -421,7 +421,8 @@ A1, A2, A3, A4, A5, S1, S2, S3, M1, M2.
 
 Контейнер — то, что можно отдельно запустить: приложение, сервер, база данных.
 
-<img width="1164" height="1170" alt="image" src="https://github.com/user-attachments/assets/fdc18fc8-22ae-4194-a58e-df769a277b83" />
+<img width="1130" height="1067" alt="image" src="https://github.com/user-attachments/assets/e2765625-c6ac-40ce-b17f-a0d83d9fb814" />
+
 
 
 
